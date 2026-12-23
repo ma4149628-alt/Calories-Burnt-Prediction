@@ -1,0 +1,15 @@
+{
+  "Model": "Decision Tree",
+  "best_params": {
+    "max_depth": 15,
+    "min_samples_split": 5
+  },
+  "train_mse": 2.3445,
+  "train_rmse": 1.5312,
+  "train_mae": 0.8965,
+  "train_r2": 0.99939,
+  "test_mse": 27.0925,
+  "test_rmse": 5.205,
+  "test_mae": 3.4157,
+  "test_r2": 0.99329
+}
