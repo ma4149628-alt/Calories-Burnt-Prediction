@@ -1,0 +1,15 @@
+{
+  "Model": "Random Forest",
+  "best_params": {
+    "max_depth": null,
+    "n_estimators": 150
+  },
+  "train_mse": 1.1514,
+  "train_rmse": 1.073,
+  "train_mae": 0.6564,
+  "train_r2": 0.9997,
+  "test_mse": 7.1417,
+  "test_rmse": 2.6724,
+  "test_mae": 1.705,
+  "test_r2": 0.99823
+}
