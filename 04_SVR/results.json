@@ -1,0 +1,16 @@
+{
+  "Model": "SVR",
+  "best_params": {
+    "C": 100,
+    "epsilon": 0.1,
+    "kernel": "rbf"
+  },
+  "train_mse": 0.1801,
+  "train_rmse": 0.4244,
+  "train_mae": 0.2718,
+  "train_r2": 0.99995,
+  "test_mse": 0.1931,
+  "test_rmse": 0.4394,
+  "test_mae": 0.3059,
+  "test_r2": 0.99995
+}
